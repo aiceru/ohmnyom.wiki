@@ -9,6 +9,7 @@
 |email|string|
 |name|string|
 |password|string|
+|photourl|string|
 |oauthtype|oAuthType(enum)|
 |oauthid|string|
 |signedup|date|
