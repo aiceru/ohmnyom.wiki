@@ -3,31 +3,31 @@
 * `/pets` : Collection of `pet`s
 
 ### Document `user`
-|Key|Value|
-|---|---|
-|id|string|
-|email|string|
+|Key|Value|Extra|
+|---|---|---|
+|id|string|Doc ID|
+|email|string|Index|
 |name|string|
 |password|string|
 |photourl|string|
-|oauthtype|oAuthType(enum)|
-|oauthid|string|
+|oauthtype|oAuthType(enum)|Composite Index - oAuth|
+|oauthid|string|Composite Index - oAuth|
 |signedup|date|
-|pets|[]string| -> slice of pet id
+|pets|list of string|list of pet id|
 
 ### Document `pet`
-|Key|Value|
-|---|---|
-|id|string|
+|Key|Value|Extra|
+|---|---|---|
+|id|string|Doc ID|
 |name|string|
 |adopted|date|
 |kind|string|
-|feeds|[]Feed| -> Collection of `feed`
+|feeds|Collection of `feed`s|nested collection|
 
 ### Document `feed`
-|Key|Value|
-|---|---|
-|feeded|date| -> reversed timestamp
+|Key|Value|Extra|
+|---|---|---|
+|feeded|date|timestamp, index|
 |feeder|string| -> user id
 |amount|int|
 |unit|string|
