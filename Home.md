@@ -29,5 +29,5 @@
 |---|---|---|
 |feeded|date|timestamp, index|
 |feeder|string| -> user id
-|amount|int|
+|amount|double|
 |unit|string|
